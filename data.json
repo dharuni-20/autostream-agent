@@ -1,0 +1,10 @@
+{
+  "pricing": {
+    "basic": "Basic Plan: $29/month, 10 videos, 720p",
+    "pro": "Pro Plan: $79/month, unlimited videos, 4K, AI captions"
+  },
+  "policies": [
+    "No refunds after 7 days",
+    "24/7 support available only on Pro plan"
+  ]
+}
